@@ -1,0 +1,17 @@
+﻿# Java / IntelliJ IDEA
+.idea/
+out/
+target/
+*.iml
+*.class
+
+# C# / Visual Studio / Rider
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Общее
+.DS_Store
+Thumbs.db
